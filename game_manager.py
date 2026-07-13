@@ -54,6 +54,5 @@ class GameManager:
             car.destroy()
             self.cars.remove(car)
         self.car_count = 0
-        self.level = 1
         self.speed = 20
 

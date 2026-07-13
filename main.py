@@ -41,6 +41,7 @@ while is_game_on:
             scoreboard.reset()
             player_turt.reset()
             game_manager.reset_spawn()
+            game_manager.level = 1
         if car.xcor() < -310:
             car.destroy()
             game_manager.car_count -= 1
